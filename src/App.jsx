@@ -4,6 +4,9 @@ import "./App.css";
 const phone = "919622287412";
 const email = "khalidatourandtravel@gmail.com";
 
+const address = "Yembran, Idi Pora, District Baramulla, Jammu & Kashmir, India";
+const mapLink = "https://www.google.com/maps/search/?api=1&query=Yembran+Idi+Pora+Baramulla+Jammu+Kashmir";
+
 const packages = [
   {
     name: "Glimpses of Kashmir Valley",
@@ -339,6 +342,9 @@ Message: ${form.message}`;
             >
               Instagram ↗
             </a>
+            <a href={mapLink} target="_blank" rel="noreferrer">
+              📍 {address} ↗
+            </a>
           </div>
         </div>
 
@@ -417,6 +423,11 @@ Message: ${form.message}`;
           </a>
 
           <p>Discover Kashmir. Create memories that last forever.</p>
+
+          <a href={mapLink} target="_blank" rel="noreferrer" className="footer-address">
+            📍 {address} ↗
+          </a>
+
           <a href="#home" className="back-top">BACK TO TOP ↑</a>
         </div>
 
